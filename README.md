@@ -1,6 +1,8 @@
 # Alloy-Calculator
 Alloy composition and melting charge calculator with periodic table element picker and master alloy suggestions.
-<!DOCTYPE html>
+
+Made By: Haziq Sajjad
+Reg No: 12-3-1-015-2024
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Alloy Composition and Melting Charge Calculator</title>
